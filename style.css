@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080b16;
+    color: #fff;
+}
+
+header {
+    background: #0d1222;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #202944;
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+}
+
+.logo span, .heading span {
+    color: #9b6dff;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #a77bff;
+}
+
+.menu-btn {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 26px;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background:
+    radial-gradient(circle at 80% 40%, #30205b 0%, transparent 35%),
+    #080b16;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.intro {
+    color: #a77bff;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 60px);
+    margin: 12px 0;
+}
+
+.hero h2 {
+    color: #a77bff;
+    font-size: 25px;
+}
+
+.hero-text {
+    color: #b9bfd0;
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    margin: 10px 8px 0 0;
+    padding: 11px 22px;
+    background: #8655e8;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a17aff;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid #8655e8;
+}
+
+.section {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+.heading {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.about-box, .edu-card, .project-card, .contact-box {
+    background: #11182a;
+    border: 1px solid #252f49;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.about-box {
+    max-width: 850px;
+    margin: auto;
+    color: #c2c9d8;
+    line-height: 1.9;
+    text-align: left;
+}
+
+.education-container, .projects-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.edu-card, .project-card {
+    text-align: left;
+    transition: 0.3s;
+}
+
+.edu-card:hover, .project-card:hover {
+    transform: translateY(-6px);
+    border-color: #986aff;
+}
+
+.edu-card h3, .project-card h3 {
+    color: #a77bff;
+    margin-bottom: 10px;
+}
+
+.edu-card p, .project-card p {
+    color: #c2c9d8;
+    line-height: 1.7;
+}
+
+.edu-card span, .project-card span {
+    display: inline-block;
+    margin-top: 12px;
+    color: #8c9bb8;
+    font-size: 13px;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skill {
+    padding: 13px 25px;
+    background: #151d32;
+    border: 1px solid #554083;
+    border-radius: 8px;
+    color: #d5c6ff;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #8655e8;
+    color: white;
+}
+
+.project-card a {
+    display: block;
+    color: #a77bff;
+    text-decoration: none;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.project-card a:hover {
+    color: white;
+}
+
+.contact-box {
+    max-width: 600px;
+    margin: auto;
+    line-height: 2.5;
+    color: #c2c9d8;
+}
+
+footer {
+    background: #0d1222;
+    padding: 22px;
+    text-align: center;
+    color: #8c9bb8;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #11182a;
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        gap: 18px;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 60px 7%;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+
+    .education-container, .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .heading {
+        font-size: 27px;
+    }
+}
